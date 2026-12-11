@@ -197,7 +197,7 @@ Never discard losing candidates. Retain source value, source timestamp, validati
 
 <p class="sub">Explain why the selected option fits the business constraints—and where complexity is intentionally avoided.</p>
 
-| Decision | Choice | Trade-off / rationale |
+| Decision | Choice | Trade-off / Rationale |
 |---|---|---|
 | Batch vs streaming | Hybrid | Batch is cheaper for scheduled files, streaming only where freshness SLA requires it. |
 | Point-to-point vs event backbone | Event backbone | Decouples producers and consumers, adds schema and operations discipline. |
@@ -243,7 +243,7 @@ Never discard losing candidates. Retain source value, source timestamp, validati
 <div class="card sm ctr"><b>DQ pass rate</b></div>
 <div class="card sm ctr"><b>Manual match rate</b></div>
 <div class="card sm ctr"><b>Data freshness</b></div>
-<div class="card sm ctr"><b>API p95 latency</b></div>
+<div class="card sm ctr"><b>API P95 latency</b></div>
 <div class="card sm ctr"><b>Event lag</b></div>
 <div class="card sm ctr"><b>Reconciliation variance</b></div>
 </div>
