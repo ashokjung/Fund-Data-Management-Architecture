@@ -231,8 +231,8 @@ Never discard losing candidates. Retain source value, source timestamp, validati
 
 <div class="row flow tight" style="gap:36px">
 <div class="card"><b>1. Foundation</b><span><strong>Weeks 1–4</strong><br>Canonical model • raw zone • provider adapters • first 2 providers</span></div>
-<div class="card teal"><b>2. Mastering</b><span><strong>Weeks 5–8</strong><br>Normalization • identity matching • quality • survivorship • exception workflow</span></div>
-<div class="card"><b>3. Serving</b><span><strong>Weeks 9–12</strong><br>REST APIs • events • first consumer • analytical pipeline • dashboards</span></div>
+<div class="card teal"><b>2. Mastering</b><span><strong>Weeks 5–8</strong><br>Normalization • Identity matching • quality • survivorship • exception workflow</span></div>
+<div class="card"><b>3. Serving</b><span><strong>Weeks 9–12</strong><br>REST APIs • events • first consumer • Analytical pipeline • dashboards</span></div>
 <div class="card teal"><b>4. Hardening</b><span><strong>Weeks 13–16</strong><br>Remaining providers • lineage • security • performance • DR • production</span></div>
 </div>
 
